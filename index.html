@@ -3,325 +3,357 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vite App</title>
-    <meta name="description" content="" />
-
-    <meta
-      http-equiv="Cache-Control"
-      content="no-cache, no-store, must-revalidate"
-    />
-    <meta http-equiv="Pragma" content="no-cache" />
-    <meta http-equiv="Expires" content="0" />
+    <title>Портфолио 2025</title>
+    <meta name="description" content="Портфолио 2025. Сделано для БЮРО." />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Fira+Code&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
       rel="stylesheet"
     />
 
     <link rel="icon" type="image/svg+xml" href="assets/svg/vite.svg" />
-    <link rel="stylesheet" href="assets/fonts/lato/stylesheet.css" />
   </head>
   <body>
-    <pug src="src/includes/header.pug" />
-    <pug src="src/includes/sec-nav.pug" />
+    <!--  <pug src="src/includes/header.pug" />
+    <pug src="src/includes/sec-nav.pug" /> -->
 
     <main id="app" class="page">
-      <section id="first" class="first uni-sec">
+      <section class="uni-sec">
         <div class="container">
-          <div class="row g-3">
-            <div class="col-12 text-primary">
-              <svg class="sprite-icon">
-                <use xlink:href="assets/svg/svg_sprite.svg#geo"></use>
-              </svg>
-              <svg class="sprite-icon">
-                <use xlink:href="assets/svg/svg_sprite.svg#link-arrow"></use>
-              </svg>
-            </div>
-
-            <div class="col-6">
-              11111111 111111 11111 11111111 11111 1 1111111 111111 11111
-              11111111 11111 1 1 1 1 1 1 1 1
-            </div>
-            <div class="col-3">
-              11111111 111111 11111 11111111 11111 1 1111111 111111 11111
-              11111111 11111 1 1 1 1 1 1 1 1
-            </div>
-            <div class="col-3">
-              11111111 111111 11111 11111111 11111 1 1111111 111111 11111
-              11111111 11111 1 1 1 1 1 1 1 1
-
-              <a href="#" class="link-primary">sdfds </a>
-
-              <a href="#" class="link">sdfds </a>
-              <a href="#" class="">sdfds </a>
-            </div>
-
-            <div class="col-12 col-xs-4 col-sm-6 col-md-12 text-bg-newcolor">
-              <h3>test col-xs</h3>
-            </div>
-
-            <div class="col-12">
-              <pug src="src/includes/header.pug" />
-            </div>
-
-            <div class="col-12">
-              <article class="card">
-                <div class="card__wrap-media">
+          <div class="row gy-6 g-lg-6">
+            <div class="col-12 col-xs-10 col-sm-5 col-lg-4">
+              <article
+                class="card card-portfolio card-portfolio--hero position-sticky top-header-height"
+              >
+                <div
+                  data-src="assets/img/@2x.jpg"
+                  class="ratio ratio-1x1 text-bg-primary card__wrap-media"
+                >
                   <img
+                    src="assets/img/hero.png"
+                    srcset="assets/img/hero@2x.png 2x"
                     loading="lazy"
-                    src="assets/img"
-                    alt=""
-                    class="card__img"
+                    title="Артур"
+                    alt="Артур Шайдуллин"
+                    class="text-bg-primary card__img"
                   />
                 </div>
 
                 <div class="card__content">
-                  <div class="card__title">card</div>
-                  <div class="card__text">card text</div>
-                  <button type="button" class="btn btn-secondary card__trigger">
-                    card trigger
-                  </button>
+                  <h1 class="h6 mb-1 opacity-75">Дизайн, фронтенд, бэкенд</h1>
+                  <a
+                    href="https://t.me/artywork"
+                    title="https://t.me/artywork"
+                    class="h2 display-4 card__title"
+                    >Артур Шайдуллин</a
+                  >
+                  <div class="card__text pt-3">
+                    <p>
+                      Помогу выявить проблемы на существующем сайте и предложу
+                      их решение.
+                    </p>
+
+                    <p>Разработаю дизайн с нуля или в вашем стиле.</p>
+                  </div>
+
+                  <div class="card__foot">
+                    <a href="https://t.me/artywork" target="_blank">
+                      @artywork
+                    </a>
+                  </div>
                 </div>
               </article>
             </div>
 
-            <div class="col-12">
-              <button type="button" class="btn btn-primary opacity-70">
-                button
-              </button>
-              <button type="button" class="btn btn-secondary">secondary</button>
-              <button type="button" class="btn btn-teal">teal</button>
+            <div class="col-12 col-sm-7 col-lg-8">
+              <div class="row gx-3 gy-5 row-cols-2 row-cols-sm-1 row-cols-lg-2">
+                <div class="col">
+                  <article data-gallery class="card card-portfolio">
+                    <div
+                      data-src="assets/img/rus-arma-page.png"
+                      class="ratio ratio-16x9 card__wrap-media"
+                    >
+                      <img
+                        src="assets/img/thumbnail-rus-arma.jpg"
+                        srcset="assets/img/thumbnail-rus-arma@2x.jpg 2x"
+                        loading="lazy"
+                        alt=""
+                        class="card__img"
+                      />
+                    </div>
 
-              <button type="button" class="btn btn-accent">button</button>
-              <button type="button" class="btn btn-newcolor">newcolor</button>
-              <button type="button" class="btn btn-outline-newcolor">
-                newcolor
-              </button>
-              <button type="button" class="btn btn-custom">
-                new custom color
-              </button>
-              <button type="button" class="btn btn-outline-custom">
-                new custom color
-              </button>
-              <button type="button" class="btn custom2-button">
-                custom2-button
-              </button>
-              <button type="button" class="btn custom2-outline-button">
-                custom2-outline-button
-              </button>
-              <button type="button" class="btn btn-bd-primary">
-                btn-bd-primary
-              </button>
-              <button type="button" class="btn btn-danger">btn-danger</button>
-              <button type="button" class="btn btn-dark">btn-dark</button>
-            </div>
+                    <div class="card__content">
+                      <h5 class="h5 card__title">Rus-arma</h5>
+                      <div class="card__text">
+                        Задача: обновить сайт.
+                        <br />
+                        От меня: дизайн, фроненд и бэкенд.
+                      </div>
 
-            <div class="col-12 d-none">
-              <div class="grid text-center" style="--bs-gap: 0.5rem">
-                <div class="g-col-6 g-col-md-4 text-bg-secondary">
-                  .g-col-6 .g-col-md-4
+                      <div class="card__foot">
+                        <a
+                          href="https://rus-arma.ru"
+                          title="rus-arma.ru"
+                          target="_blank"
+                          >rus-arma.ru</a
+                        >
+                      </div>
+                    </div>
+                  </article>
                 </div>
-                <div class="g-col-6 g-col-md-4 text-bg-secondary">
-                  .g-col-6 .g-col-md-4
+                <div class="col">
+                  <article data-gallery class="card card-portfolio">
+                    <div
+                      data-src="assets/img/biopeptides-page.png"
+                      class="ratio ratio-16x9 card__wrap-media"
+                    >
+                      <img
+                        src="assets/img/thumbnail-biopeptides.jpg"
+                        srcset="assets/img/thumbnail-biopeptides@2x.jpg 2x"
+                        loading="lazy"
+                        alt=""
+                        class="text-bg-primary card__img"
+                      />
+                    </div>
+
+                    <div class="card__content">
+                      <h5 class="h5 card__title">Bio peptides</h5>
+                      <div class="card__text">
+                        Задача: обновить дизайн.
+                        <br />
+                        От меня: только дизайн.
+                      </div>
+
+                      <div class="card__foot d-none">
+                        <a href="#">link</a>
+                      </div>
+                    </div>
+                  </article>
                 </div>
-                <div class="g-col-6 g-col-md-4 text-bg-secondary">
-                  .g-col-6 .g-col-md-4
+                <div class="col">
+                  <article data-gallery class="card card-portfolio">
+                    <div
+                      data-src="assets/img/klinika-zdorovie-page.png"
+                      class="ratio ratio-16x9 card__wrap-media"
+                    >
+                      <img
+                        src="assets/img/thumbnail-klinika-zdorovie.jpg"
+                        srcset="assets/img/thumbnail-klinika-zdorovie@2x.jpg 2x"
+                        loading="lazy"
+                        alt=""
+                        class="text-bg-primary card__img"
+                      />
+                    </div>
+
+                    <div class="card__content">
+                      <h5 class="h5 card__title">Клиника Здоровье</h5>
+                      <div class="card__text">
+                        Задача: обновить дизайн.
+                        <br />
+                        От меня: только дизайн.
+                      </div>
+
+                      <div class="card__foot d-none">
+                        <a href="#">link</a>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+                <div class="col">
+                  <article data-gallery class="card card-portfolio">
+                    <div
+                      data-src="assets/img/site-up-page.png"
+                      class="ratio ratio-16x9 card__wrap-media"
+                    >
+                      <img
+                        src="assets/img/thumbnail-site-up.jpg"
+                        srcset="assets/img/thumbnail-site-up@2x.jpg 2x"
+                        loading="lazy"
+                        alt=""
+                        class="text-bg-primary card__img"
+                      />
+                    </div>
+
+                    <div class="card__content">
+                      <h5 class="h5 card__title">Site UP</h5>
+                      <div class="card__text">
+                        <span class="text-decoration-line-through"
+                          >Задача: обновить дизайн</span
+                        >
+                        <br />
+                        Проект в дело не пошёл.
+                      </div>
+
+                      <div class="card__foot d-none">
+                        <a href="#">link</a>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+                <div class="col">
+                  <article data-gallery class="card card-portfolio">
+                    <div
+                      data-src="assets/img/preview.jpg"
+                      class="ratio ratio-16x9 card__wrap-media"
+                    >
+                      <img
+                        src="assets/img/preview.jpg"
+                        srcset="assets/img/preview@2x.jpg 2x"
+                        loading="lazy"
+                        alt=""
+                        class="text-bg-primary card__img"
+                      />
+                    </div>
+
+                    <div class="card__content">
+                      <h5 class="h5 card__title">Будущий проект</h5>
+                      <div class="card__text">
+                        Задача: делать лучше
+                        <br />
+                        От меня: только дизайн.
+                      </div>
+
+                      <div class="card__foot d-none">
+                        <a href="#">link</a>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+                <div class="col">
+                  <article data-gallery class="card card-portfolio">
+                    <div
+                      data-src="assets/img/preview.jpg"
+                      class="ratio ratio-16x9 card__wrap-media"
+                    >
+                      <img
+                        src="assets/img/preview.jpg"
+                        srcset="assets/img/preview@2x.jpg 2x"
+                        loading="lazy"
+                        alt=""
+                        class="text-bg-primary card__img"
+                      />
+                    </div>
+
+                    <div class="card__content">
+                      <h5 class="h5 card__title">Будущий проект</h5>
+                      <div class="card__text">
+                        Задача: делать лучше
+                        <br />
+                        От меня: только дизайн.
+                      </div>
+
+                      <div class="card__foot d-none">
+                        <a href="#">link</a>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+                <div class="col">
+                  <article data-gallery class="card card-portfolio">
+                    <div
+                      data-src="assets/img/preview.jpg"
+                      class="ratio ratio-16x9 card__wrap-media"
+                    >
+                      <img
+                        src="assets/img/preview.jpg"
+                        srcset="assets/img/preview@2x.jpg 2x"
+                        loading="lazy"
+                        alt=""
+                        class="text-bg-primary card__img"
+                      />
+                    </div>
+
+                    <div class="card__content">
+                      <h5 class="h5 card__title">Будущий проект</h5>
+                      <div class="card__text">
+                        Задача: делать лучше
+                        <br />
+                        От меня: только дизайн.
+                      </div>
+
+                      <div class="card__foot d-none">
+                        <a href="#">link</a>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+                <div class="col">
+                  <article data-gallery class="card card-portfolio">
+                    <div
+                      data-src="assets/img/preview.jpg"
+                      class="ratio ratio-16x9 card__wrap-media"
+                    >
+                      <img
+                        src="assets/img/preview.jpg"
+                        srcset="assets/img/preview@2x.jpg 2x"
+                        loading="lazy"
+                        alt=""
+                        class="text-bg-primary card__img"
+                      />
+                    </div>
+
+                    <div class="card__content">
+                      <h5 class="h5 card__title">Будущий проект</h5>
+                      <div class="card__text">
+                        Задача: делать лучше
+                        <br />
+                        От меня: только дизайн.
+                      </div>
+
+                      <div class="card__foot d-none">
+                        <a href="#">link</a>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+                <div class="col">
+                  <article data-gallery class="card card-portfolio">
+                    <div
+                      data-src="assets/img/preview.jpg"
+                      class="ratio ratio-16x9 card__wrap-media"
+                    >
+                      <img
+                        src="assets/img/preview.jpg"
+                        srcset="assets/img/preview@2x.jpg 2x"
+                        loading="lazy"
+                        alt=""
+                        class="text-bg-primary card__img"
+                      />
+                    </div>
+
+                    <div class="card__content">
+                      <h5 class="h5 card__title">Будущий проект</h5>
+                      <div class="card__text">
+                        Задача: делать лучше
+                        <br />
+                        От меня: только дизайн.
+                      </div>
+
+                      <div class="card__foot d-none">
+                        <a href="#">link</a>
+                      </div>
+                    </div>
+                  </article>
                 </div>
               </div>
             </div>
 
-            <div class="col-12">
-              <div class="vstack gap-3">
-                <div class="p-2">First item</div>
-                <div class="p-2">Second item</div>
-                <div class="p-2">Third item</div>
-              </div>
-            </div>
-
-            <div class="col-12">
-              <details class="details" open name="details">
-                <summary class="details__head">
-                  <h4 class="h4 details__title">Нативный аккардион</h4>
-                  <div class="details__arrow">></div>
-                </summary>
-
-                <div class="details__body">
-                  <div class="details__content">
-                    Значимость этих проблем настолько очевидна, что новая модель
-                    организационной деятельности влечёт за собой интересный
-                    процесс внедрения модернизации модели развития. Не вызывает
-                    сомнений, что новая модель организационной деятельности
-                    напрямую зависит от поставленных обществом и правительством
-                    задач. Равным образом понимание сущности ресурсосберегающих
-                    технологий влечёт за собой интересный процесс внедрения
-                    модернизации новых предложений. Задача организации, в
-                    особенности же новая модель организационной деятельности
-                    создаёт предпосылки качественно новых шагов для поэтапного и
-                    последовательного развития общества. Задача организации, в
-                    особенности же дальнейшее развитие различных форм
-                    деятельности позволяет оценить значение направлений
-                    прогрессивного развития. Идейные соображения высшего
-                    порядка, а также социально-экономическое развитие требует
-                    анализа дальнейших направлений развития.
-                  </div>
-                </div>
-              </details>
-              <details class="details" name="details">
-                <summary class="details__head">
-                  <h4 class="h4 details__title">Title</h4>
-                  <div class="details__arrow">></div>
-                </summary>
-
-                <div class="details__body">
-                  <div class="details__content">
-                    Значимость этих проблем настолько очевидна, что новая модель
-                    организационной деятельности влечёт за собой интересный
-                    процесс внедрения модернизации модели развития. Не вызывает
-                    сомнений, что новая модель организационной деятельности
-                    напрямую зависит от поставленных обществом и правительством
-                    задач. Равным образом понимание сущности ресурсосберегающих
-                    технологий влечёт за собой интересный процесс внедрения
-                    модернизации новых предложений. Задача организации, в
-                    особенности же новая модель организационной деятельности
-                    создаёт предпосылки качественно новых шагов для поэтапного и
-                    последовательного развития общества. Задача организации, в
-                    особенности же дальнейшее развитие различных форм
-                    деятельности позволяет оценить значение направлений
-                    прогрессивного развития. Идейные соображения высшего
-                    порядка, а также социально-экономическое развитие требует
-                    анализа дальнейших направлений развития.
-                  </div>
-                </div>
-              </details>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="uni-sec">
-        <div class="container">
-          <div class="row g-3">
-            <div class="col-12">
-              <div class="hstack gap-3">
-                <div class="p-2 text-bg-primary ratio ratio-5x1">
-                  First item
-                </div>
-                <div class="p-2">Second item</div>
-                <div class="p-2">Third item</div>
-                <div class="p-2">Third item</div>
-                <div class="p-2">Third item</div>
-                <div class="p-2">Third item</div>
-                <div class="p-2">Third item</div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section class="uni-sec">
-        <div class="container">
-          <div class="row g-3">
-            <div class="col-6">
-              <div class="card p-5 bg-primary bg-opacity-10">
-                <img
-                  src="assets/svg/javascript.svg"
-                  class="card-img-top mb-6"
-                  alt=""
-                />
-                <div class="card-body bd-cyan-400 bg-cyan-400 text-color-400">
-                  <h5 class="card-title text-primary">Card title</h5>
-                  <p class="card-text text-color-custom-100">
-                    Some quick example text to build on the card title and make
-                    up the bulk of the card's content.
-                  </p>
-                  <p class="card-text">
-                    Some quick example text to build on the card title and make
-                    up the bulk of the card's content.
-                  </p>
-                  <a href="#" class="btn btn-primary">Go somewhere</a>
-                  <a href="#" class="card-link">Go somewhere</a>
-                  <a href="#" class="link-newcolor">Go somewhere</a>
-                  <a href="#" class="link-danger border border-custom"
-                    >Go somewhere</a
-                  >
-                  <a href="#" class="link-custom">Custom color link ggg</a>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-6">
-              <div class="card p-6 text-bg-custom bg-opacity-50 rounded-7">
-                <img
-                  src="assets/svg/javascript.svg"
-                  class="card-img-top"
-                  alt=""
-                />
-                <div class="card-body">
-                  <h5 class="card-title text-newcolor">Card title</h5>
-                  <p class="card-text bd-newcolor-800">
-                    Some quick example text to build on the card title and make
-                    up the bulk of the card's content.
-                  </p>
-                  <p class="card-text text-newcolor custom-300">
-                    Some quick example text to build on the card title and make
-                    up the bulk of the card's content.
-                  </p>
-                  <a href="#" class="btn btn-primary">Go somewhere</a>
-                  <a href="#" class="card-link">Go somewhere</a>
-                  <a href="#" class="link-newcolor">Go somewhere</a>
-                  <a href="#" class="link-danger border border-newcolor"
-                    >Go somewhere</a
-                  >
-                  <a href="#" class="link-custom">Custom color link ggg</a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section class="uni-sec">
-        <div class="container">
-          <div class="row g-3">
-            <div class="col-12">
-              <div class="card text-bg-newcolor bg-opacity-25">
-                <img
-                  src="assets/svg/javascript.svg"
-                  class="card-img-top"
-                  alt=""
-                />
-                <div class="card-body bg-newcolor-200 bg-custom-100">
-                  <h5 class="card-title">Card title</h5>
-                  <p class="card-text text-newcolor bg-custom">
-                    Some quick example text to build on the card title and make
-                    up the bulk of the card's content.
-                  </p>
-                  <p class="card-text bg-custom-300 body-custom">
-                    Some quick example text to build on the card title and make
-                    up the bulk of the card's content.
-                  </p>
-                  <p class="card-text bg-primary-300 text-primary">
-                    Some quick example text to build on the card title and make
-                    up the bulk of the card's content.
-                  </p>
-                  <a href="#" class="btn btn-primary">Go somewhere</a>
-                  <a href="#" class="card-link">Go somewhere</a>
-                  <a href="#" class="link-newcolor">Go somewhere</a>
-                  <a href="#" class="link-danger">Go somewhere</a>
-                  <a href="#" class="link-custom">Custom color link ggg</a>
-                </div>
-              </div>
+            <div class="col-12 pt-5">
+              *Кстати, здесь светлая и тёмная темы сайта, и тёмная тема
+              сгенерирована автоматически и включается тоже автоматически.
             </div>
           </div>
         </div>
       </section>
     </main>
 
-    <pug src="src/includes/footer.pug" />
+    <!--   <pug src="src/includes/footer.pug" /> -->
 
-    <svg class="sprite-icon text-primary">
+    <!--  <svg class="sprite-icon text-primary">
       <use xlink:href="assets/svg/svg_sprite.svg#geo"></use>
-    </svg>
+    </svg> -->
 
     <script defer type="module" src="/src/main.js"></script>
   </body>

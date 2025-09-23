@@ -1,20 +1,20 @@
 // import IMask from 'imask';
-//import lightGallery from 'lightgallery';
+import lightGallery from 'lightgallery';
 //import lgFullscreen from 'lightgallery/plugins/fullscreen';
-import { Modal } from 'bootstrap/js/dist/modal';
+//import { Modal } from 'bootstrap/js/dist/modal';
 //import Modal from 'bootstrap/js/dist/modal'
 
-import Swiper from 'swiper';
-import { Navigation, Pagination, EffectFade, Autoplay } from 'swiper/modules';
+//import Swiper from 'swiper';
+//import { Navigation, Pagination, EffectFade, Autoplay } from 'swiper/modules';
 
-Swiper.use([Navigation, Pagination, EffectFade, Autoplay]);
+//Swiper.use([Navigation, Pagination, EffectFade, Autoplay]);
 
 // Инициализация при загрузке DOM-дерева
 document.addEventListener('DOMContentLoaded', () => {
   // initTelMasks();
-  // initLightGalleries();
-  initTemplateSlider();
-  initTemplateSlider2();
+  initLightGalleries();
+  //initTemplateSlider();
+  //initTemplateSlider2();
 });
 
 // Функция инициализации масок телефонных номеров
@@ -35,7 +35,7 @@ function initLightGalleries() {
       licenseKey: '0000 0000 0000 0000',
       download: false,
       fullScreen: false,
-      plugins: [lgFullscreen],
+      counter: false,
       selector: '[data-src]',
     });
   });

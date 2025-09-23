@@ -1,5 +1,5 @@
 // import Swiper styles
-import 'swiper/css/bundle';
+//import 'swiper/css/bundle';
 //import 'swiper/css';
 //import 'swiper/css/autoplay';
 //import 'swiper/css/controller';
@@ -22,18 +22,19 @@ import 'lightgallery/css/lightgallery.css';
 import './assets/styles/custom-bootstrap.scss';
 
 import './assets/styles/style.scss';
-import './assets/styles/header.scss';
+//import './assets/styles/header.scss';
 import './assets/styles/sections.scss';
-import './assets/styles/footer.scss';
+//import './assets/styles/footer.scss';
 
 import './assets/styles/typograf.scss';
 import './assets/styles/links.scss';
 import './assets/styles/buttons.scss';
-import './assets/styles/nav.scss';
-import './assets/styles/details.scss';
+//import './assets/styles/nav.scss';
+//import './assets/styles/details.scss';
 
 import './assets/styles/card.scss';
-import './assets/styles/stuff.scss';
+import './assets/styles/card-portfolio.scss';
+//import './assets/styles/stuff.scss';
 import './assets/styles/added-styles.scss';
 
 //import './assets/styles/shortened.scss';

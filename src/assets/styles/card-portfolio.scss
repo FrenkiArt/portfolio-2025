@@ -1,0 +1,66 @@
+@import 'rfs/scss';
+
+.card-portfolio {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+
+  .card__wrap-media {
+    @include rfs(1.5rem, border-radius);
+    border: 0.5px solid #ced4da;
+  }
+
+  .card__img {
+  }
+
+  .card__icon {
+  }
+
+  .card__content {
+    --gap: 0rem;
+    padding: 0.75rem 0.5rem 0;
+    height: 100%;
+  }
+
+  .card__title {
+    text-decoration: none;
+    display: block;
+  }
+
+  a.card__title {
+    &:hover,
+    &:focus-visible {
+      color: var(--color-primary, inherit);
+    }
+  }
+
+  .card__text {
+  }
+
+  .card__foot {
+    margin-top: auto;
+    padding-top: 0.25rem;
+  }
+  .card__trigger {
+  }
+}
+
+.card-portfolio--hero {
+  gap: 1.5rem;
+  height: auto;
+
+  .card__wrap-media {
+    @include rfs(2.5rem, border-radius);
+    border: 0.5px solid #ced4da;
+
+    background-image: radial-gradient(
+      82.03% 82.03% at 47.92% 46.21%,
+      rgba(255, 255, 255, 0.66) 0%,
+      #fe5000 100%
+    );
+  }
+
+  .card__content {
+    padding: 0rem 0.5rem 0;
+  }
+}

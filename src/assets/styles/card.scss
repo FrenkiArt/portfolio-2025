@@ -1,15 +1,11 @@
 @import 'rfs/scss';
 
 .card {
-  display: flex;
-  position: relative;
-
   // .card__wrap-media
   &__wrap-media {
     position: relative;
     flex-shrink: 0;
-    border-top-left-radius: inherit;
-    border-top-right-radius: inherit;
+    border-radius: inherit;
   }
 
   // .card__img
@@ -32,7 +28,7 @@
   &__content {
     display: flex;
     flex-direction: column;
-    gap: 1rem;
+    gap: var(--gap, 1rem);
   }
 
   // .card__title

@@ -8,9 +8,11 @@ a {
     border-color 0.2s ease-out,
     text-underline-offset 0.2s ease-out;
   text-underline-offset: 0.25em;
+  color: var(--color-primary, initial);
+  text-decoration-color: rgba(254, 80, 0, 0.33);
 }
 
 a:hover {
   //text-underline-offset: 0.18em;
-  //text-decoration-color: rgba(0, 0, 0, 0.5);
+  text-decoration-color: rgba(254, 80, 0, 0.66);
 }
