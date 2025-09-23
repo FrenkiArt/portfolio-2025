@@ -52,7 +52,9 @@
   .card__wrap-media {
     @include rfs(2.5rem, border-radius);
     border: 0.5px solid #ced4da;
+  }
 
+  .card__img {
     background-image: radial-gradient(
       82.03% 82.03% at 47.92% 46.21%,
       rgba(255, 255, 255, 0.66) 0%,
